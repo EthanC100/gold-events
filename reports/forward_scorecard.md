@@ -1,6 +1,6 @@
 # Forward scorecard
 
-Updated 2026-12-07. 7 weeks logged, 5 with realised moves.
+Updated 2026-12-14. 8 weeks logged, 6 with realised moves.
 
 ## Frozen model, 5-day prediction vs realised
 
@@ -10,8 +10,8 @@ Hit rate = share of weeks with the right sign. MAE is compared with predicting n
 
 | asset | weeks | direction hit rate | mean error (realised - pred) | MAE | MAE of no change |
 |---|---:|---:|---:|---:|---:|
-| gold | 5 | 0.60 | -1.95% | 3.29% | 3.34% |
-| silver | 5 | 0.80 | -3.23% | 4.72% | 5.33% |
+| gold | 6 | 0.67 | -1.23% | 3.14% | 3.32% |
+| silver | 6 | 0.83 | -2.12% | 4.50% | 5.10% |
 
 ## Probabilities: Brier score (lower is better)
 
@@ -32,5 +32,6 @@ Hit rate = share of weeks with the right sign. MAE is compared with predicting n
 | 2026-11-09 | v2-rolling | -0.12% | -6.57% | -2.50% | -11.65% | 98 | -68 |  |  |
 | 2026-11-16 | v2-rolling | +0.35% | -5.37% | +0.81% | -8.09% | 114 | -80 |  |  |
 | 2026-11-23 | v2-rolling | +0.28% | -0.65% | -1.97% | -0.81% | 190 | +25 |  |  |
-| 2026-11-30 | v2-rolling | +0.83% | - | +0.49% | - | 150 | -39 |  |  |
+| 2026-11-30 | v2-rolling | +0.83% | +3.19% | +0.49% | +3.92% | 150 | -39 |  |  |
 | 2026-12-07 | v2-rolling | -1.21% | - | -0.58% | - | 137 | +31 |  |  |
+| 2026-12-14 | v2-rolling | +0.44% | - | -1.02% | - | 167 | +66 |  |  |
